@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-oled-bg: #09090b;
+  --color-oled-surface: #18181b;
+  --color-oled-border: #27272a;
+  --color-kinetic-accent: #10b981;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-oled: #09090b;
+  --surface-oled: #18181b;
+  --border-oled: #27272a;
+  --accent-emerald: #10b981;
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-top: env(safe-area-inset-top, 0px);
+}
+
+html,
+body {
+  background-color: #09090b;
+  color: #f4f4f5;
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 100dvh;
+}
+
+button,
+[role="button"],
+[role="tab"],
+a {
+  touch-action: manipulation;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
